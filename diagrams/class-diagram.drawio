@@ -591,7 +591,7 @@
         </UserObject>
         <UserObject label="RebateApplication" plantUmlId="cls_142" plantUmlBaseStyle="swimlane;collapsible=0;fontStyle=0;align=center;fontSize=14;fontColor=#000000;startSize=32;spacingLeft=0;fillColor=#F1F1F1;strokeColor=#181818;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;marginBottom=0;stackSpacing=0;marginTop=5.5;" plantUmlBaseValue="RebateApplication" id="WmWGejRxZhybWBCetA42-142">
           <mxCell parent="WmWGejRxZhybWBCetA42-1" style="swimlane;collapsible=0;fontStyle=0;align=center;fontSize=14;fontColor=#000000;startSize=32;spacingLeft=0;fillColor=#F1F1F1;strokeColor=#181818;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;marginBottom=0;stackSpacing=0;marginTop=5.5;" vertex="1">
-            <mxGeometry height="349.5" width="246.56" x="1447.3899999999999" y="810" as="geometry" />
+            <mxGeometry height="368.5" width="246.56" x="1447.3899999999999" y="810" as="geometry" />
           </mxCell>
         </UserObject>
         <UserObject label="applicationId: String" plantUmlId="mb_143" plantUmlBaseStyle="text;html=1;align=left;verticalAlign=middle;spacingLeft=20;spacingRight=4;overflow=hidden;rotatable=0;fillColor=none;strokeColor=none;fontSize=14;fontColor=#000000;fontStyle=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" plantUmlBaseValue="applicationId: String" id="WmWGejRxZhybWBCetA42-143">
@@ -759,6 +759,16 @@
             <mxGeometry height="6" width="6" x="8" y="6.5" as="geometry" />
           </mxCell>
         </UserObject>
+        <UserObject label="getStatus(): ApplicationStatus" plantUmlId="mb_174b" plantUmlBaseStyle="text;html=1;align=left;verticalAlign=middle;spacingLeft=20;spacingRight=4;overflow=hidden;rotatable=0;fillColor=none;strokeColor=none;fontSize=14;fontColor=#000000;fontStyle=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" plantUmlBaseValue="getStatus(): ApplicationStatus" id="RA-getStatus">
+          <mxCell parent="WmWGejRxZhybWBCetA42-142" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=20;spacingRight=4;overflow=hidden;rotatable=0;fillColor=none;strokeColor=none;fontSize=14;fontColor=#000000;fontStyle=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="19" width="246.56" y="349.5" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" plantUmlId="vis_175b" plantUmlBaseStyle="ellipse;fillColor=#84BE84;strokeColor=#038048;strokeWidth=1;movable=0;connectable=0;" plantUmlBaseValue="" id="RA-getStatus-vis">
+          <mxCell parent="RA-getStatus" style="ellipse;fillColor=#84BE84;strokeColor=#038048;strokeWidth=1;movable=0;connectable=0;" vertex="1">
+            <mxGeometry height="6" width="6" x="8" y="6.5" as="geometry" />
+          </mxCell>
+        </UserObject>
         <UserObject label="Complaint" plantUmlId="cls_176" plantUmlBaseStyle="swimlane;collapsible=0;fontStyle=0;align=center;fontSize=14;fontColor=#000000;startSize=32;spacingLeft=0;fillColor=#F1F1F1;strokeColor=#181818;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;marginBottom=0;stackSpacing=0;marginTop=5.5;" plantUmlBaseValue="Complaint" id="WmWGejRxZhybWBCetA42-176">
           <mxCell parent="WmWGejRxZhybWBCetA42-1" style="swimlane;collapsible=0;fontStyle=0;align=center;fontSize=14;fontColor=#000000;startSize=32;spacingLeft=0;fillColor=#F1F1F1;strokeColor=#181818;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;marginBottom=0;stackSpacing=0;marginTop=5.5;" vertex="1">
             <mxGeometry height="273.5" width="289.83" x="357.0049999999999" y="820" as="geometry" />
@@ -824,7 +834,7 @@
             <mxGeometry height="6" width="6" x="8" y="6.5" as="geometry" />
           </mxCell>
         </UserObject>
-        <UserObject label="handledBy: String" plantUmlId="mb_189" plantUmlBaseStyle="text;html=1;align=left;verticalAlign=middle;spacingLeft=20;spacingRight=4;overflow=hidden;rotatable=0;fillColor=none;strokeColor=none;fontSize=14;fontColor=#000000;fontStyle=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" plantUmlBaseValue="handledBy: String" id="WmWGejRxZhybWBCetA42-189">
+        <UserObject label="handledBy: CommitteeMember" plantUmlId="mb_189" plantUmlBaseStyle="text;html=1;align=left;verticalAlign=middle;spacingLeft=20;spacingRight=4;overflow=hidden;rotatable=0;fillColor=none;strokeColor=none;fontSize=14;fontColor=#000000;fontStyle=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" plantUmlBaseValue="handledBy: CommitteeMember" id="WmWGejRxZhybWBCetA42-189">
           <mxCell parent="WmWGejRxZhybWBCetA42-176" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=20;spacingRight=4;overflow=hidden;rotatable=0;fillColor=none;strokeColor=none;fontSize=14;fontColor=#000000;fontStyle=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" vertex="1">
             <mxGeometry height="19" width="289.83" y="151.5" as="geometry" />
           </mxCell>
@@ -1493,12 +1503,6 @@
             <mxGeometry height="16" width="25.269170000000003" x="1189.9958299999998" y="800" as="geometry" />
           </mxCell>
         </UserObject>
-        <mxCell id="2vl2upTsTZ95NfR_zKwK-4" edge="1" parent="WmWGejRxZhybWBCetA42-1" source="WmWGejRxZhybWBCetA42-24" style="endArrow=none;html=1;strokeColor=#181818;fontColor=#000000;fontSize=11;exitX=0.95;exitY=1;exitDx=0;exitDy=0;entryX=0.05;entryY=0;entryDx=0;entryDy=0;rounded=0;" target="WmWGejRxZhybWBCetA42-92" value="">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="717" y="736" as="sourcePoint" />
-            <mxPoint x="1219" y="1330" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <UserObject label="Menu" plantUmlId="cls_92" plantUmlBaseStyle="swimlane;collapsible=0;fontStyle=0;align=center;fontSize=14;fontColor=#000000;startSize=32;spacingLeft=0;fillColor=#F1F1F1;strokeColor=#181818;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;marginBottom=0;stackSpacing=0;marginTop=5.5;" plantUmlBaseValue="Menu" id="WmWGejRxZhybWBCetA42-92">
           <mxCell parent="WmWGejRxZhybWBCetA42-1" style="swimlane;collapsible=0;fontStyle=0;align=center;fontSize=14;fontColor=#000000;startSize=32;spacingLeft=0;fillColor=#F1F1F1;strokeColor=#181818;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;marginBottom=0;stackSpacing=0;marginTop=5.5;" vertex="1">
             <mxGeometry height="254.5" width="212.62" x="722.23" y="936" as="geometry" />

@@ -16,7 +16,7 @@
             <mxPoint x="570" y="440" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="GVAaRyLgK_EaGl3OxSuL-8" connectable="0" parent="GVAaRyLgK_EaGl3OxSuL-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Complaints /&lt;div&gt;Feedback reports&amp;nbsp;&lt;/div&gt;" vertex="1">
+        <mxCell id="GVAaRyLgK_EaGl3OxSuL-8" connectable="0" parent="GVAaRyLgK_EaGl3OxSuL-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Complaints /&lt;div&gt;poll results /&lt;/div&gt;&lt;div&gt;feedback reports&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="0.0101" y="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
@@ -27,7 +27,7 @@
             <mxPoint x="340" y="580" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="GVAaRyLgK_EaGl3OxSuL-5" connectable="0" parent="GVAaRyLgK_EaGl3OxSuL-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Menu data /&lt;div&gt;&amp;nbsp;Complaint update&lt;/div&gt;" vertex="1">
+        <mxCell id="GVAaRyLgK_EaGl3OxSuL-5" connectable="0" parent="GVAaRyLgK_EaGl3OxSuL-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Menu / poll data /&lt;div&gt;complaint update /&lt;/div&gt;&lt;div&gt;report request&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.0158" y="-3" as="geometry">
             <mxPoint x="-20" as="offset" />
           </mxGeometry>
@@ -94,7 +94,7 @@
             <mxPoint x="410" y="490" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="GVAaRyLgK_EaGl3OxSuL-22" connectable="0" parent="GVAaRyLgK_EaGl3OxSuL-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Confirmation" vertex="1">
+        <mxCell id="GVAaRyLgK_EaGl3OxSuL-22" connectable="0" parent="GVAaRyLgK_EaGl3OxSuL-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Account data" vertex="1">
           <mxGeometry relative="1" x="-0.1235" y="-5" as="geometry">
             <mxPoint y="-1" as="offset" />
           </mxGeometry>
@@ -105,7 +105,7 @@
             <mxPoint x="470" y="470" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="GVAaRyLgK_EaGl3OxSuL-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Account data" vertex="1">
+        <mxCell id="GVAaRyLgK_EaGl3OxSuL-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=11;" value="Confirmation" vertex="1">
           <mxGeometry height="30" width="60" x="220" y="560" as="geometry" />
         </mxCell>
         <mxCell id="GVAaRyLgK_EaGl3OxSuL-26" edge="1" parent="1" source="GVAaRyLgK_EaGl3OxSuL-1" style="endArrow=classic;html=1;rounded=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" target="GVAaRyLgK_EaGl3OxSuL-19" value="">
