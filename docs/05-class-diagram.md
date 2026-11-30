@@ -216,6 +216,6 @@ Generalisation is drawn as a solid line with a hollow triangular arrowhead
 pointing to `User`. Associations are plain solid lines carrying a label and
 multiplicities at each end. The relationship between `Poll` and `PollOption` is
 a composition, drawn with a filled diamond at the `Poll` end, because an option
-has no existence independent of the poll that offers it all other relationships
+has no existence independent of the poll that offers it. All other relationships
 are ordinary associations, the participating objects being independently
 meaningful.

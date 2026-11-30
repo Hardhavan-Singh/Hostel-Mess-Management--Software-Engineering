@@ -45,7 +45,7 @@ other function know who the user is, so it is marked "All".
 | FR18 | Action taken on result is recorded | P1, P3 | UC-09 | 6.0 → 2.0 | Poll (actionTaken) | UCD, AD-P |
 | FR19 | Apply for rebate with dates and reason | P2 | UC-05 | 4.0 (4.1) | Student, RebateApplication | UCD, AD-R, SD/CoD, STM |
 | FR20 | Instant acknowledgement | P2 | UC-05 | 4.0 (4.3) | RebateApplication | AD-R, SD/CoD, STM |
-| FR21 | Refuse if less than one day's notice | P2 | UC-05 | 4.0 (4.2) | RebateApplication (validateNotice) | AD-R, SD/CoD, STM |
+| FR21 | Refuse if under one day's notice or dates overlap | P2 | UC-05 | 4.0 (4.2) | RebateApplication (validateNotice) | AD-R, SD/CoD, STM |
 | FR22 | Pending list shown to warden | P2 | UC-06 | 4.0 (4.4) | Warden | UCD, AD-R, SD/CoD |
 | FR23 | Record who decided and when | P2 | UC-06 | 4.0 (4.5) | RebateApplication (decidedOn) | AD-R, SD/CoD |
 | FR24 | Tell student the decision and days | P2 | UC-06 | 4.0 (4.6) | Notification | AD-R, SD/CoD, STM |

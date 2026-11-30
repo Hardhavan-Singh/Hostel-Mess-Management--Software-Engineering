@@ -104,7 +104,7 @@ The menu is recorded and available to students. Any earlier version is preserved
 | **Use Case ID** | UC-04 |
 | **Actors** | Student |
 | **Purpose** | To record a student's assessment of a meal against the menu served |
-| **Requirements** | FR10, FR11, FR12, FR13, NFR1, NFR10 |
+| **Requirements** | FR10, FR11, FR12, FR13, FR14, NFR1, NFR10, C3 |
 
 **Preconditions**  
 The student is logged in. A menu has been published for the meal. The meal has been served.
@@ -285,11 +285,17 @@ The committee member is logged in.
 6. The system displays the result to all students.
 7. The committee member records the action taken on the result against the menu subsequently published.
 
-**E xception Flow — E1: Student attempts to vote twice**  
+**Alternate Flow — A1: Tie**  
+At step 5, if two or more options receive the same highest number of votes, the system flags the tie and the committee member decides which option to act on at step 7.
+
+**Exception Flow — E1: Student attempts to vote twice**  
 At step 4, the system declines the second vote and displays the vote already recorded.
 
 **Exception Flow — E2: Poll closes with no votes**  
 At step 5, if no votes have been cast, the system closes the poll and records that no preference was established.
+
+**Exception Flow — E3: Invalid poll details**  
+At step 1, if fewer than two options are given or the closing date is not in the future, the system shows an error and the poll is not created.
 
 **Postconditions**  
 The poll is closed, its result is visible to students, and the action taken on it is recorded.
