@@ -2,7 +2,7 @@
 
 ## 3.1 Sub-Domain Selected
 
-Within the domain of hostel management this project addresses the sub-domain of mess management specifically the publishing of the menu, the collection of student feedback on meals and the administration of mess fee rebates at Hostel D (Neeram Hall), Thapar Institute of Engineering and Technology, Patiala, which serves close to 800 students across three meals a day.
+Within the domain of hostel management this project addresses the sub-domain of mess management, specifically the publishing of the menu, the collection of student feedback on meals and the administration of mess fee rebates at Hostel D (Neeram Hall), Thapar Institute of Engineering and Technology, Patiala, which serves close to 800 students across three meals a day.
 
 ## 3.2 The Existing Process
 
@@ -12,7 +12,7 @@ Three separate arrangements are currently in use. The menu is announced on hoste
 
 ### Problem 1 — The menu is announced but not recorded
 
-A WhatsApp message is read once and then buried under later messages. A student who wants to check the menu for dinner at five o'clock has to scroll back through the group to find it. Worse, when a menu is changed the revised message looks exactly like the original, so there is no way to tell what was finally served. Since no dated record survives a complaint about a meal cannot afterwards be matched to the dish it concerned.
+A WhatsApp message is read once and then buried under later messages. A student who wants to check the menu for dinner at five o'clock has to scroll back through the group to find it. Worse, when a menu is changed the revised message looks exactly like the original, so there is no way to tell what was finally served. Since no dated record survives, a complaint about a meal cannot afterwards be matched to the dish it concerned.
 
 ### Problem 2 — Rebate applications cannot be tracked
 
@@ -28,4 +28,4 @@ These three problems share a common cause. The menu, the rebates and the feedbac
 
 ## 3.5 The Proposed Solution
 
-The proposed system brings these functions together in a single application with role-based access for four users — student, mess committee, warden and mess contractor. Students view a permanently recorded daily menu, rate meals, raise complaints and apply for rebates online. The committee updates the menu and acts on aggregated feedback. The warden approves or rejects rebate applications with each decision recorded and communicated automatically. The contractor receives consolidated reports on ratings and complaints. Because every function draws on the same records, feedback can be linked to the meal itconcerns, rebate applications carry a visible status from submission todecision and decisions about the mess can rest on recorded data rather than recollection.
+The proposed system brings these functions together in a single application with role-based access for five kinds of user: student, mess committee, warden, mess contractor and administrator. Students view a permanently recorded daily menu, rate meals, vote in menu polls, raise complaints and apply for rebates online. The committee updates the menu, runs menu polls and acts on aggregated feedback. The warden approves or rejects rebate applications with each decision recorded and communicated automatically. The contractor receives consolidated reports on ratings and complaints, and the administrator manages user accounts. Because every function draws on the same records, feedback can be linked to the meal it concerns, rebate applications carry a visible status from submission to decision and decisions about the mess can rest on recorded data rather than recollection.
