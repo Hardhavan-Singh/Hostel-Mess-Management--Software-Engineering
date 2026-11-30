@@ -3,10 +3,9 @@
 ## 4.1 Method Used
 
 Requirements were gathered from two sources. The principal instrument was a structured questionnaire of fifteen
-questions circulated online among the residents of Hostel D (Neeram Hall) and answered by 51 students. The questions were framed around the three problems identified in Section 3, so that each problem could be tested against the experience of the students who use the mess daily. In addition informal discussion was held with members of the hostel
-mess committee in order to understand the administrative side of the process which students do not observe.
+questions circulated online among the residents of Hostel D (Neeram Hall) and answered by 51 students. The questions were framed around the three problems identified in Section 3, so that each problem could be tested against the experience of the students who use the mess daily. In addition, a short interview with members of the hostel mess committee is planned as a second stage, to understand the administrative side of the process which students do not see. Until it is done, the committee-side and rebate requirements below are treated as provisional.
 
-A questionnaire was preferred to interviews for the student population because the problems concern the routine experience of a large number of people rather than the working of any single role and a sample of this size indicates how widespread each difficulty is. Interviews were preferred for the committee because that side of the process involves few people and requires explanation rather than measurement.
+A questionnaire was preferred to interviews for the student population because the problems concern the routine experience of a large number of people rather than the working of any single role and a sample of this size indicates how widespread each difficulty is. An interview suits the committee better, because that side of the process involves only a few people and needs explanation rather than measurement.
 
 ### Limitations of the Survey
 
@@ -16,20 +15,20 @@ The 51 respondents represent approximately six per cent of the hostel's resident
 
 | Stakeholder | Role in the system |
 |---|---|
-| Student | Views the menu, rates meals, raises complaints, applies for rebates |
+| Student | Views the menu, rates meals, votes in menu polls, raises complaints, applies for rebates |
 | Mess Committee | Publishes and revises the menu, conducts menu polls, reviews aggregated feedback, tracks complaints |
 | Warden | Approves or rejects rebate applications; holds administrative oversight |
-| Mess Contractor | Receives consolidated reports on ratings, complaints and expected attendance |
-| System Administrator | Manages user accounts and role assignment |
+| Mess Contractor | Receives consolidated reports on ratings and complaints |
+| Administrator | Manages user accounts and role assignment |
 
 ## 4.3 Findings from the Survey
 
 ### Menu communication
 
-Of the 51 respondents, 88.2 per cent rely on the hostel WhatsApp group to check the menu confirming it as the principal channel. The strongest single finding of the survey concerns the reliability of that channel: 92.2 per cent reported having reached the mess and found the food different from what was announced, 9.8 per cent of them describing his as a frequent occurrence. A smaller majority, 58.8 per cent reported having to scroll back through the group to
+Of the 51 respondents, 88.2 per cent rely on the hostel WhatsApp group to check the menu confirming it as the principal channel. The strongest single finding of the survey concerns the reliability of that channel: 92.2 per cent reported having reached the mess and found the food different from what was announced, and 9.8 per cent of all respondents said it happens often. A smaller majority, 58.8 per cent, reported having to scroll back through the group to
 locate the menu.
 
-Support for a dedicated menu page was positive but not unanimous: 56.9 per centsaid they would use one, 23.5 per cent were uncertain, and 19.6 per cent said they would not. This qualified response is recorded as it stands. It  indicates that a menu display alone is unlikely to be sufficient reason for a student to open the application and that the menu should therefore be presented alongside the functions students do actively want.
+Support for a dedicated menu page was positive but not unanimous: 56.9 per cent said they would use one, 23.5 per cent were uncertain, and 19.6 per cent said they would not. This qualified response is recorded as it stands. It indicates that a menu display alone is unlikely to be sufficient reason for a student to open the application and that the menu should therefore be presented alongside the functions students do actively want.
 
 ### Mess rebates
 
@@ -41,9 +40,9 @@ correspondingly narrow base. One respondent remarked that rebates had not been
 something they had considered until the survey raised the matter, despite
 having been absent from the hostel on several occasions; this may indicate that
 the present paper process discourages use or is not widely understood, though
-the survey cannot establish this. Requirements concerning rebates are
-consequently based principally on discussion with the mess committee rather
-than on the student survey.
+the survey cannot establish this. The rebate requirements are
+therefore based mainly on how the present paper process works, and will be
+checked in the committee interview.
 
 Notwithstanding the low usage, 52.9 per cent of respondents said they would
 prefer to apply online and track the application, with a further 25.5 per cent
@@ -141,7 +140,7 @@ a poll and record its outcome against the menu.
 |---|---|
 | FR19 | The system shall allow a student to submit a rebate application specifying a start date, an end date and a reason. |
 | FR20 | The system shall acknowledge receipt of an application immediately upon submission. |
-| FR21 | The system shall reject an application submitted less than one day before the stated start date. |
+| FR21 | The system shall reject an application submitted less than one day before the stated start date, or one whose dates overlap an existing application by the same student. |
 | FR22 | The system shall present pending applications to the warden for approval or rejection. |
 | FR23 | The system shall record the identity of the approving authority and the time of the decision. |
 | FR24 | The system shall notify the student of the decision and, where approved, of the number of rebate days credited. |
