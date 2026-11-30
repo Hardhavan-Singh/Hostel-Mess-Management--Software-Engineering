@@ -55,13 +55,15 @@ Student · Mess Committee Member · Warden · Mess Contractor · Administrator
 - [x] Sub-domain and problem identification
 - [x] Requirement gathering and analysis (51 survey responses)
 - [x] SRS (functional requirements, non-functional requirements, constraints)
-- [x] Use case narratives (10 use cases)
+- [x] Use case narratives (11 use cases)
 - [x] Use case diagram
 - [x] Class diagram
 - [x] Activity diagrams (rebate workflow; menu poll with fork, join and loop)
 - [x] Sequence diagram (rebate application and processing)
 - [x] Collaboration diagram (corresponds to the sequence diagram)
 - [x] Data flow diagrams (Context, Level-0, Level-1 for rebate management)
+- [x] State chart for RebateApplication (other relevant diagram)
+- [x] Traceability matrix
 - [ ] Feasibility analysis
 - [ ] Conclusion
 
