@@ -59,8 +59,8 @@ Student · Mess Committee Member · Warden · Mess Contractor · Administrator
 - [x] Use case diagram
 - [x] Class diagram
 - [x] Activity diagrams (rebate workflow; menu poll with fork, join and loop)
-- [ ] Sequence diagram
-- [ ] Collaboration diagram
+- [x] Sequence diagram (rebate application and processing)
+- [x] Collaboration diagram (corresponds to the sequence diagram)
 - [x] Data flow diagrams (Context, Level-0, Level-1 for rebate management)
 - [ ] Feasibility analysis
 - [ ] Conclusion
