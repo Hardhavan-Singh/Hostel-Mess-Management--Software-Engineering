@@ -326,3 +326,50 @@ At step 2, if no records exist for the selected period, the system states this a
 
 **Postconditions**  
 The report is produced and is available to the committee and the contractor. No stored data is altered.
+
+---
+
+## UC-11 — Manage User Accounts
+
+| | |
+|---|---|
+| **Use Case ID** | UC-11 |
+| **Actors** | Administrator |
+| **Purpose** | To create accounts for new residents and staff, give each one the right role, and close accounts that should no longer work |
+| **Requirements** | FR2, FR3, FR4, C1 |
+
+**Preconditions**  
+The administrator is logged in. For a student account, the person is on the
+hostel's list of residents.
+
+**Main Flow**
+1. The administrator opens the account management screen.
+2. The administrator enters the person's details (name, roll number or employee
+   ID, email).
+3. The administrator picks a role: student, committee member, warden or
+   contractor.
+4. The system checks that no account already exists for that roll number or ID.
+5. The system creates the account with the chosen role and a temporary password.
+6. The system confirms that the account has been created.
+
+**Alternate Flow — A1: Change a role**  
+At step 2, the administrator can pick an existing account instead, for example
+when a student joins the mess committee, and change only its role. The change is
+saved from the next login.
+
+**Alternate Flow — A2: Deactivate an account**  
+At step 2, the administrator can pick an existing account and deactivate it, for
+example when a student leaves the hostel. The account's records are kept, but
+the person can no longer log in (see UC-01, E1).
+
+**Exception Flow — E1: Duplicate account**  
+At step 4, if an account already exists for that roll number or ID, the system
+does not create a second one and shows the existing account instead.
+
+**Exception Flow — E2: Not a resident**  
+At step 4, if a student account is requested for someone who is not on the list
+of residents, the system refuses it (constraint C1).
+
+**Postconditions**  
+The account exists with exactly one role, or has been updated or deactivated.
+Every change is recorded with the administrator's name and the time (NFR9).
