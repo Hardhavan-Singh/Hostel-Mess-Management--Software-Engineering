@@ -33,9 +33,9 @@ Student · Mess Committee Member · Warden · Mess Contractor · Administrator
 1. User Management
 2. Menu Management
 3. Meal Feedback and Rating
-4. Rebate Management
-5. Complaint Management
-6. Menu Poll
+4. Menu Poll
+5. Rebate Management
+6. Complaint Management
 7. Reports and Analytics
 
 ## Repository Structure
