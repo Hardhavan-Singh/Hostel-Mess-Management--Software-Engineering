@@ -68,4 +68,4 @@ The questionnaire was designed to verify from the students who actually use the 
 
 ## Note on Method
 
-A questionnaire was chosen over interviews because the problems concern the routine experience of a large number of students rather than the detailed working of any one role and a sample of this size gives a more reliable picture of how widespread each problem is. Informal discussion with members of the mess committee was used alongside the survey to understand the administrative side of the process which students do not observe directly.
+A questionnaire was chosen over interviews because the problems concern the routine experience of a large number of students rather than the detailed working of any one role and a sample of this size gives a more reliable picture of how widespread each problem is. A short interview with members of the mess committee is planned as a second stage, to understand the administrative side of the process which students do not see.

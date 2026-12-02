@@ -191,7 +191,7 @@ The warden is logged in. At least one application holds the status "pending".
 8. The system notifies the student of the decision and, where approved, of the days credited.
 
 **Alternate Flow — A1: Partial approval**  
-At step 4, the warden may approve a shorter period than that claimed. The systemm records both the period claimed and the period approved, together with the remark.
+At step 4, the warden may approve a shorter period than that claimed. The system records both the period claimed and the period approved, together with the remark.
 
 **Exception Flow — E1: Application withdrawn**  
 At step 3, if the student has withdrawn the application in the interim, the system states this and returns the warden to step 1.
