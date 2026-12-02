@@ -42,10 +42,11 @@ Student · Mess Committee Member · Warden · Mess Contractor · Administrator
 
 | Folder | Contents |
 |---|---|
-| `docs/` | Written sections — domain intro, problem identification, requirements, use case narratives, class diagram notes |
+| `docs/` | Report sections 1 to 13, one file each |
 | `diagrams/` | draw.io source files (.drawio) |
 | `diagrams/exports/` | Exported PNG diagrams for the report |
-| `survey/` | Requirement gathering questionnaire and responses |
+| `survey/` | Questionnaire and summary of the 51 responses |
+| `report/` | Lab evaluation report (PDF and Word) |
 
 ## Progress
 
@@ -54,7 +55,7 @@ Student · Mess Committee Member · Warden · Mess Contractor · Administrator
 - [x] Introduction to the domain
 - [x] Sub-domain and problem identification
 - [x] Requirement gathering and analysis (51 survey responses)
-- [x] SRS (functional requirements, non-functional requirements, constraints)
+- [x] SRS (17 functional requirements, 6 non-functional requirements, 5 constraints)
 - [x] Use case narratives (11 use cases)
 - [x] Use case diagram
 - [x] Class diagram
