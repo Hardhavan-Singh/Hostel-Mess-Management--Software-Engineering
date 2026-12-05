@@ -24,7 +24,7 @@ This is how the mess works today, from a student's side:
 
 ## 2.4 Problems to be Addressed
 
-Each problem below came out of my survey of 51 residents (Section 3.1, Appendix B).
+Table 2.1 lists the four problems, each with the survey evidence behind it (see Section 3.1 and Appendix B).
 
 | ID | Problem Statement | Evidence / Source (survey, interview, observation) |
 |---|---|---|

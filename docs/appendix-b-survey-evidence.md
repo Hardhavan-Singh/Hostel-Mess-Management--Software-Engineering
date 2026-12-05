@@ -1,6 +1,6 @@
 # Appendix B: Requirement-Gathering Evidence
 
-**Hostel Mess Experience Survey.** Google Forms, shared with Hostel D (Neeram Hall) residents on 8 September 2026. Counts are out of 51 replies, taken from the exported response sheet. The problem each question tests is shown in brackets.
+**Hostel Mess Experience Survey.** Google Forms, shared with Hostel D (Neeram Hall) residents on 8 September 2026. Counts are out of 51 replies, taken from the exported response sheet. The problem each question tests is shown in brackets. Figure B.1 shows the key results by problem, and Table B.1 lists every question with its full responses.
 
 ![Key survey results, by problem](../survey/survey-chart.png)
 

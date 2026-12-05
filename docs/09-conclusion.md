@@ -14,7 +14,7 @@ One role-based web app, built mobile-first, for students, the mess committee, th
 
 ## 9.4 Major Design Decisions
 
-User is an abstract class with five roles, and approval exists only in Warden. Poll to PollOption is a composition. RebateApplication stores both the days claimed and the days approved, and its life is controlled by a state chart that keeps Declined (system) separate from Rejected (warden). Rebates were chosen for the sequence diagram, communication diagram and Level-1 DFD because they carry the most rules.
+User is an abstract class with five roles, and only Warden can approve rebates. Poll to PollOption is a composition. RebateApplication stores the days claimed and approved separately, and a state chart keeps Declined (system) apart from Rejected (warden). I modelled rebates in the most detail because they carry the most rules.
 
 ## 9.5 Expected Benefits
 

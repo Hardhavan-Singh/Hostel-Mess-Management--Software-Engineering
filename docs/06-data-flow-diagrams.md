@@ -10,7 +10,7 @@ I used **Yourdon–DeMarco notation** throughout: external entities are rectangl
 
 **Description of the diagram:**
 
-The whole system is one process, 0.0, with the five external entities around it. Students send credentials, ratings, rebate applications, complaints and votes, and get back the menu, statuses and alerts. The committee sends menu and poll data, complaint updates and report requests, and receives complaints, poll results and reports. The warden gets pending applications and sends decisions, the contractor requests and receives reports, and the administrator sends account data and gets confirmations.
+Figure 6.1 shows the whole system as one process, 0.0, with the five external entities around it. Students send credentials, ratings, rebate applications, complaints and votes, and get back the menu, statuses and alerts. The committee sends menu and poll data, complaint updates and report requests, and receives complaints, poll results and reports. The warden gets pending applications and sends decisions, the contractor requests and receives reports, and the administrator sends account data and gets confirmations.
 
 **Related use cases / requirements:**
 
@@ -30,7 +30,7 @@ All use cases; FR-01 to FR-17.
 
 **Description of the diagram:**
 
-Process 0.0 splits into seven processes, one per module, each with its own store. The table below lists them. Two flows go between processes through stores: the poll outcome from D6 feeds 2.0 Manage menu, and the menu served from D2 feeds 3.0 Process ratings. Process 7.0 reads D3, D4 and D5 to build reports.
+In Figure 6.2, process 0.0 splits into seven processes, one per module, each with its own store. Table 6.1 lists them with their stores and requirements. Two flows go between processes through stores: the poll outcome from D6 feeds 2.0 Manage menu, and the menu served from D2 feeds 3.0 Process ratings. Process 7.0 reads D3, D4 and D5 to build reports.
 
 **Related use cases / requirements:**
 
@@ -62,7 +62,7 @@ UC-01 to UC-11; FR-01 to FR-17.
 
 **Description of the diagram:**
 
-Rebate management has the most steps, so that is the process I broke down. 4.1 receives the application. 4.2 validates the dates by reading existing applications from D4, and sends a rejection reason back if they fail. 4.3 records the application and acknowledges it, 4.4 is the warden's review, 4.5 works out the rebate days and writes the final record, and 4.6 notifies the student.
+Rebate management has the most steps, so that is the process I broke down in Figure 6.3. 4.1 receives the application. 4.2 validates the dates by reading existing applications from D4, and sends a rejection reason back if they fail. 4.3 records the application and acknowledges it, 4.4 is the warden's review, 4.5 works out the rebate days and writes the final record, and 4.6 notifies the student.
 
 **Balancing.** Every flow in and out of 4.0 at Level 0 (application, decision, pending list) appears here. Checking balance across all levels also showed me that poll data and poll results were missing from the committee's flows in the context diagram, so I added them.
 

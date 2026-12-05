@@ -1,6 +1,6 @@
 # 7. Other Relevant Diagrams
 
-I added one: a **state chart for RebateApplication**. The class diagram only says a rebate application has a status. It doesn't say which status can follow which, and that's where the real rules of the rebate process sit. I didn't draw one for Complaint because its life is a straight line from open to resolved, so it wouldn't add anything.
+I added one: a **state chart for RebateApplication** (Figure 7.1), with its states described in Table 7.1. The class diagram only says a rebate application has a status. It doesn't say which status can follow which, and that's where the real rules of the rebate process sit. I didn't draw one for Complaint because its life is a straight line from open to resolved, so it wouldn't add anything.
 
 ![State Chart for RebateApplication](../diagrams/exports/state-chart-rebate.png)
 

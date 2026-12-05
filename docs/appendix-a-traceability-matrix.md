@@ -1,6 +1,6 @@
 # Appendix A: Requirements Traceability Matrix
 
-A tick means the requirement shows up in that diagram. AD-R is the rebate activity diagram (Figure 5.3) and AD-P the poll activity diagram (Figure 5.4). Every FR maps to at least one use case, and every DFD process covers at least one FR.
+A tick means the requirement shows up in that diagram. AD-R is the rebate activity diagram (Figure 5.3) and AD-P the poll activity diagram (Figure 5.4). Every FR maps to at least one use case, and every DFD process covers at least one FR. Table A.1 covers the functional requirements and Table A.2 the NFRs and constraints.
 
 | Req. ID | Use Case(s) | Class Diag. | Activity | Sequence | Comm. | DFD Process | Problem |
 |---|---|---|---|---|---|---|---|

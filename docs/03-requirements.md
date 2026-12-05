@@ -11,6 +11,12 @@ I used a **questionnaire**. I made a 15-question Google Form, the "Hostel Mess E
 
 Why a survey? These are everyday problems shared by many students, and a survey is the quickest way to see how common each one is. The committee's side is different, since students never see it, so a short interview with committee members is planned as the next step. Until then, the rebate and committee-side requirements are provisional. The full questionnaire, all responses and a chart are in Appendix B.
 
+> **SURVEY AT A GLANCE**
+>
+> **51** responses  ·  **15** questions  ·  shared on **8 September 2026**
+>
+> Headline result: **92.2%** had found the food different from the announced menu
+
 **Limitation:** 51 replies is only about 6% of residents, and since the form went out on WhatsApp, it probably reached the students most active there.
 
 One open answer described the whole problem in a line: “Everything is cluttered they should be in one application.” Another led directly to the menu poll module (P4).
@@ -29,7 +35,7 @@ One open answer described the whole problem in a line: “Everything is cluttere
 
 ## 3.3 Functional Requirements
 
-Priority is High (H), Medium (M) or Low (L). Each requirement points to the problem it solves.
+Table 3.2 lists the functional requirements. Priority is High (H), Medium (M) or Low (L), and the last column shows which problem each one solves.
 
 | ID | Functional Requirement | Priority (H/M/L) | Addresses Problem |
 |---|---|---|---|
@@ -55,6 +61,8 @@ Priority is High (H), Medium (M) or Low (L). Each requirement points to the prob
 
 ## 3.4 Non-Functional Requirements
 
+Table 3.3 gives each category one measurable target, so every NFR can actually be tested rather than just claimed.
+
 | ID | Category | Non-Functional Requirement |
 |---|---|---|
 | NFR-01 | Performance | The current day's menu shall load within 3 seconds, with at least 200 users logged in at meal times. |
@@ -67,6 +75,8 @@ Priority is High (H), Medium (M) or Low (L). Each requirement points to the prob
 **Table 3.3: Non-functional requirements**
 
 ## 3.5 Constraints and Assumptions
+
+Most of the constraints in Table 3.4 come straight from existing hostel rules. C4 is about budget and C6 is the legal one.
 
 | ID | Type | Constraint |
 |---|---|---|

@@ -1,6 +1,6 @@
 # 8. Feasibility Analysis
 
-Can this actually be built, paid for, used, finished in time, and run legally? I went through each question for this specific project. The numbers are rough. They're estimates for a first version that I'd build on my own, not quotes.
+Can this actually be built, paid for, used, finished in time, and run legally? I went through each question for this specific project. The numbers are rough. They're estimates for a first version that I'd build on my own, not quotes. Table 8.1 sums up all five types.
 
 | Feasibility Type | Analysis Specific to This Project | Conclusion (Feasible / Partially / Not) |
 |---|---|---|
@@ -12,7 +12,7 @@ Can this actually be built, paid for, used, finished in time, and run legally? I
 
 **Table 8.1: Feasibility analysis**
 
-To check the schedule, I estimated the size at about **3,000 lines of code** for 17 FRs and 11 use cases, and used the basic COCOMO model in organic mode (a small team building a familiar kind of system).
+To check the schedule, I estimated the size at about **3,000 lines of code** for 17 FRs and 11 use cases, and used the basic COCOMO model in organic mode (a small team building a familiar kind of system). Table 8.2 shows the result.
 
 | Measure | Formula | Result |
 |---|---|---|

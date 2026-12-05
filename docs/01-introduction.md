@@ -10,6 +10,12 @@ At Thapar Institute of Engineering and Technology, Patiala, every hostel runs it
 
 Three groups keep it running. A catering company, Sodexo, does the cooking and serving. The hostel warden handles administration, including rebates on the mess fee for students who are away. And an elected student mess committee speaks for the residents, plans the menu with the caterer and keeps an eye on food quality.
 
+> **HOSTEL D AT A GLANCE**
+>
+> **About 800** residents  ·  **3** meals a day  ·  **around 2,400** meals daily
+>
+> Run by **Sodexo** (catering), the **warden** (administration) and the **student mess committee**
+
 ## 1.3 Existing Practices / System
 
 Some of this already happens online, but each part went online separately:

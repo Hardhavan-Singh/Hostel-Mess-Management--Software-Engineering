@@ -35,7 +35,7 @@ UC-01 to UC-11; FR-01 to FR-17.
 
 I picked the classes out of the nouns in the narratives and dropped anything that was really an attribute or sat outside the system. Every attribute has a type and every operation has parameters.
 
-User is abstract, because nobody is just a "user". Student, CommitteeMember, Warden, Contractor and Administrator inherit from it. Poll to PollOption is the one composition: delete a poll and its options go too, and a poll needs at least two (2..*). Menu to MenuItem is a plain many-to-many association, since a dish like paneer butter masala appears on many menus. RebateApplication keeps daysClaimed and daysApproved separately so a partial approval keeps both numbers, and approveRebate() exists only in Warden, which is how NFR-02 and C5 show up in the design.
+User is abstract, because nobody is just a "user". Student, CommitteeMember, Warden, Contractor and Administrator inherit from it. Poll to PollOption is the one composition: delete a poll and its options go too, and a poll needs at least two (2..*). Menu to MenuItem is a plain many-to-many association, since a dish like paneer butter masala appears on many menus. RebateApplication keeps daysClaimed and daysApproved separately so a partial approval keeps both numbers, and approveRebate() exists only in Warden, which is how NFR-02 and C5 show up in the design. Table 5.1 lists every relationship with its multiplicity.
 
 **Related use cases / requirements:**
 
@@ -156,7 +156,7 @@ UC-05, UC-06; FR-10 to FR-13; NFR-02; C2.
 
 **Description of the diagram:**
 
-This is the same interaction as Figure 5.5, arranged around links instead of time. It has the same four objects and the same message numbers, 1 to 8 with 6a and 6b, so any message can be matched with the sequence diagram using Table 5.2.
+Figure 5.6 shows the same interaction as Figure 5.5, arranged around links instead of time. It has the same four objects and the same message numbers, 1 to 8 with 6a and 6b, so any message can be matched with the sequence diagram using Table 5.2.
 
 A link is drawn only between objects that actually message each other. Self-links carry messages 1, 3, 4 and 5, and guards like [valid] and [approve] replace the alt fragments. What stands out is that the student never talks to the warden directly. Every decision reaches the student through RebateApplication and Notification, and that is the step the paper form is missing today.
 

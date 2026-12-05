@@ -1,6 +1,6 @@
 # 4. Use Case Narratives
 
-I wrote narratives for all eleven use cases in the use case diagram (Figure 5.1), using the same names. Steps alternate between the actor and the system. Alternate flows are numbered by the step they branch from (for example, 3a), and exception flows are numbered E1, E2 and so on.
+I wrote narratives for all eleven use cases in the use case diagram (Figure 5.1), using the same names. Steps alternate between the actor and the system. Alternate flows are numbered by the step they branch from (for example, 3a), and exception flows are numbered E1, E2 and so on. The narratives are in Tables 4.1 to 4.11.
 
 ## 4.1 UC-01: Log In
 
