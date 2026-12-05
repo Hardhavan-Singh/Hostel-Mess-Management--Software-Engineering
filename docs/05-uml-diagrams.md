@@ -115,6 +115,8 @@ UC-09; FR-08, FR-09.
 
 ## 5.4 Sequence Diagram(s)
 
+There are two sequence diagrams: the rebate scenario in Figure 5.5, and the menu poll in Figure 5.6. Between them they use both alt and loop fragments, with guards on every branch.
+
 ![Sequence Diagram for Applying for and Processing a Rebate](../diagrams/exports/sequence-diagram.png)
 
 *Figure 5.5: Sequence Diagram for Applying for and Processing a Rebate*
@@ -146,17 +148,37 @@ UC-05, UC-06; FR-10 to FR-13; NFR-02; C2.
 | 7 | RebateApplication → Notification | «create» send() | FR-13 |
 | 8 | Student → Notification | markRead() | FR-13 |
 
-**Table 5.2: Messages in the sequence and communication diagrams**
+**Table 5.2: Messages in the rebate sequence diagram and the communication diagram**
+
+![Sequence Diagram for Conducting a Menu Poll](../diagrams/exports/sequence-diagram-menu-poll.png)
+
+*Figure 5.6: Sequence Diagram for Conducting a Menu Poll*
+
+**Description of the diagram:**
+
+The second sequence diagram covers UC-09, and I picked it because it needs the two fragments the rebate scenario doesn't: a loop and a nested alt. Six objects take part. The committee member creates the poll, which creates its options (at least two, matching the 2..* in the class diagram) and a notification for students.
+
+Voting sits inside a loop that runs while isOpen() is true. Each vote creates a Vote object that checks isDuplicate(student, poll), and the inner alt decides between "vote recorded" and "already voted". Once the poll closes, computeResult() asks every PollOption for its count, the result goes back to the committee and out to students, and reviseMenu() records what was done about it.
+
+**Related use cases / requirements:**
+
+UC-09; FR-08, FR-09; Figure 5.4.
+
+**Self-check:**
+
+- [x] Every object exists in the class diagram
+- [x] Every message matches an operation in the class diagram
+- [x] Uses alt and loop fragments, and follows the main and exception flows of UC-09
 
 ## 5.5 Collaboration / Communication Diagram(s)
 
 ![Communication Diagram Corresponding to Figure 5.5](../diagrams/exports/collaboration-diagram.png)
 
-*Figure 5.6: Communication Diagram Corresponding to Figure 5.5*
+*Figure 5.7: Communication Diagram Corresponding to Figure 5.5*
 
 **Description of the diagram:**
 
-Figure 5.6 shows the same interaction as Figure 5.5, arranged around links instead of time. It has the same four objects and the same message numbers, 1 to 8 with 6a and 6b, so any message can be matched with the sequence diagram using Table 5.2.
+Figure 5.7 shows the same interaction as Figure 5.5, arranged around links instead of time. It has the same four objects and the same message numbers, 1 to 8 with 6a and 6b, so any message can be matched with the sequence diagram using Table 5.2.
 
 A link is drawn only between objects that actually message each other. Self-links carry messages 1, 3, 4 and 5, and guards like [valid] and [approve] replace the alt fragments. What stands out is that the student never talks to the warden directly. Every decision reaches the student through RebateApplication and Notification, and that is the step the paper form is missing today.
 

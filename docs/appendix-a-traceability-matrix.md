@@ -1,6 +1,6 @@
 # Appendix A: Requirements Traceability Matrix
 
-A tick means the requirement shows up in that diagram. AD-R is the rebate activity diagram (Figure 5.3) and AD-P the poll activity diagram (Figure 5.4). Every FR maps to at least one use case, and every DFD process covers at least one FR. Table A.1 covers the functional requirements and Table A.2 the NFRs and constraints.
+A tick means the requirement shows up in that diagram. AD-R is the rebate activity diagram (Figure 5.3) and AD-P the poll activity diagram (Figure 5.4). The sequence column covers both sequence diagrams (Figures 5.5 and 5.6). Every FR maps to at least one use case, and every DFD process covers at least one FR. Table A.1 covers the functional requirements and Table A.2 the NFRs and constraints.
 
 | Req. ID | Use Case(s) | Class Diag. | Activity | Sequence | Comm. | DFD Process | Problem |
 |---|---|---|---|---|---|---|---|
@@ -11,8 +11,8 @@ A tick means the requirement shows up in that diagram. AD-R is the rebate activi
 | FR-05 | UC-03 | ✓ |  |  |  | 2.0 | P1 |
 | FR-06 | UC-04 | ✓ |  |  |  | 3.0 | P3 |
 | FR-07 | UC-04 | ✓ |  |  |  | 3.0 | P1, P3 |
-| FR-08 | UC-09 | ✓ | ✓ AD-P |  |  | 6.0 | P4 |
-| FR-09 | UC-09 | ✓ | ✓ AD-P |  |  | 6.0, 2.0 | P4 |
+| FR-08 | UC-09 | ✓ | ✓ AD-P | ✓ |  | 6.0 | P4 |
+| FR-09 | UC-09 | ✓ | ✓ AD-P | ✓ |  | 6.0, 2.0 | P4 |
 | FR-10 | UC-05 | ✓ | ✓ AD-R | ✓ | ✓ | 4.1, 4.3 | P2 |
 | FR-11 | UC-05 | ✓ | ✓ AD-R | ✓ | ✓ | 4.2 | P2 |
 | FR-12 | UC-06 | ✓ | ✓ AD-R | ✓ | ✓ | 4.4, 4.5 | P2 |
