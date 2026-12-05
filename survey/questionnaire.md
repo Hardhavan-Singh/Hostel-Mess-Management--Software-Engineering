@@ -10,7 +10,7 @@
 
 ## Purpose
 
-I made this survey to check the three problems from Section 2 with the students who actually use the mess. Each question maps to one problem, so the answers can back up the requirements.
+I made this survey to check the problems in Chapter 2 of the report (Table 2.1) with the students who actually use the mess. Each question maps to one problem, so the answers can back up the requirements. The full responses and charts are in docs/appendix-b-survey-evidence.md.
 
 ## Section A: Background
 
@@ -61,10 +61,10 @@ I made this survey to check the three problems from Section 2 with the students 
 
 | Problem | Questions |
 |---|---|
-| P1: Menu is announced but not recorded | 3, 4, 5, 6 |
-| P2: Rebate applications can't be tracked | 7, 8, 9, 10 |
-| P3: Feedback goes in but nothing comes out | 11, 12, 13, 14 |
-| General / unanticipated issues | 15 |
+| P1: Menu is announced on WhatsApp but never recorded | 3, 4, 5, 6 |
+| P2: Rebate applications on paper can't be tracked | 7, 8, 9, 10 |
+| P3: Feedback is collected but never answered or summarised | 11, 12, 13, 14 |
+| General issues, and P4 (no say in menu changes), which came out of an open answer | 15 |
 
 ## Note on Method
 
