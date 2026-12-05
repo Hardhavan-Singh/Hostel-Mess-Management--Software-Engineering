@@ -6,8 +6,6 @@
 
 *Figure B.1: Key survey results, by problem*
 
-**Table B.1: Survey questions and responses**
-
 | No. | Question | Responses |
 |---|---|---|
 | 1 | Which hostel do you reside in? | Hostel D: 51 (100%) |
@@ -26,4 +24,6 @@
 | 14 | Would you rate individual meals if it took less than fifteen seconds? (P3) | Yes: 34 (66.7%); Maybe: 13 (25.5%); No: 4 (7.8%) |
 | 15 | In your view, what is the single biggest problem with the present mess system? (open) | 32 answers. Most common: taste, quality and variety of food, and crowding at meal times. One answer described the poll problem (P4). |
 
-In Q8, eight students answered "No" although only seven said in Q7 that they had applied. I have reported it as recorded.
+**Table B.1: Survey questions and responses**
+
+One small oddity: in Q8, eight students answered "No", but only seven said in Q7 that they had ever applied. I've left the numbers as they came in rather than adjust them.

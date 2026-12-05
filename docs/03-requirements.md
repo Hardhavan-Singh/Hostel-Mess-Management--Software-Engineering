@@ -17,8 +17,6 @@ One open answer described the whole problem in a line: “Everything is cluttere
 
 ## 3.2 Intended Users / Stakeholders
 
-**Table 3.1: Stakeholders**
-
 | Stakeholder / User | Role and Responsibilities | Interest in the System |
 |---|---|---|
 | Student | Eats in the mess; views the menu, rates meals, votes in polls, raises complaints, applies for rebates | Knowing what is served, being heard, getting rebates without chasing the office |
@@ -27,13 +25,13 @@ One open answer described the whole problem in a line: “Everything is cluttere
 | Mess Contractor (Sodexo) | Cooks and serves; receives rating and complaint reports | Knowing which dishes students dislike, with numbers |
 | Administrator | Creates accounts, assigns roles, deactivates accounts | Only real residents and staff can use the system |
 
+**Table 3.1: Stakeholders**
+
 ## 3.3 Functional Requirements
 
 Priority is High (H), Medium (M) or Low (L). Each requirement points to the problem it solves.
 
-**Table 3.2: Functional requirements**
-
-| ID | Functional Requirement | Priority | Problem |
+| ID | Functional Requirement | Priority (H/M/L) | Addresses Problem |
 |---|---|---|---|
 | FR-01 | The system shall let a user log in with a roll number or employee ID and a password, and show only the functions of their role. | H | All |
 | FR-02 | The system shall let the administrator create, edit and deactivate user accounts. | M | All |
@@ -53,9 +51,9 @@ Priority is High (H), Medium (M) or Low (L). Each requirement points to the prob
 | FR-16 | The system shall generate reports for a chosen period: average ratings and lowest-rated items, complaints by category and status, and approved rebate days. | M | P2, P3 |
 | FR-17 | The system shall make the rating and complaint reports available to the contractor. | L | P3 |
 
-## 3.4 Non-Functional Requirements
+**Table 3.2: Functional requirements**
 
-**Table 3.3: Non-functional requirements**
+## 3.4 Non-Functional Requirements
 
 | ID | Category | Non-Functional Requirement |
 |---|---|---|
@@ -66,9 +64,9 @@ Priority is High (H), Medium (M) or Low (L). Each requirement points to the prob
 | NFR-05 | Auditability | Every approval, rejection and status change shall be logged with the user ID and a timestamp. |
 | NFR-06 | Privacy | Ratings and comments shall be shown to the committee and contractor only as averages of at least 5 responses, never per student. |
 
-## 3.5 Constraints and Assumptions
+**Table 3.3: Non-functional requirements**
 
-**Table 3.4: Constraints**
+## 3.5 Constraints and Assumptions
 
 | ID | Type | Constraint |
 |---|---|---|
@@ -78,5 +76,7 @@ Priority is High (H), Medium (M) or Low (L). Each requirement points to the prob
 | C4 | Budget / Platform | No budget: the system must run on institute servers with free, open-source software and no paid third-party services. |
 | C5 | Policy | Rebate approval rests with the warden and cannot be delegated. |
 | C6 | Legal | Student data must be handled in line with institute policy and India's Digital Personal Data Protection Act, 2023. |
+
+**Table 3.4: Constraints**
 
 **Assumptions.** Every resident has a smartphone with internet access. The institute can share the list of residents for creating accounts. The committee and the contractor are willing to use the app instead of WhatsApp and paper.

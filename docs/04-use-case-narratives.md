@@ -4,8 +4,6 @@ I wrote narratives for all eleven use cases in the use case diagram (Figure 5.1)
 
 ## 4.1 UC-01: Log In
 
-**Table 4.1: Use case narrative, UC-01**
-
 | Field | Details |
 |---|---|
 | Use Case ID | UC-01 |
@@ -22,9 +20,9 @@ I wrote narratives for all eleven use cases in the use case diagram (Figure 5.1)
 | Postconditions | The user is signed in under exactly one role. |
 | Business Rules / Notes | Passwords are stored as salted hashes (NFR-02). |
 
-## 4.2 UC-02: View Daily Menu
+**Table 4.1: Use case narrative: UC-01**
 
-**Table 4.2: Use case narrative, UC-02**
+## 4.2 UC-02: View Daily Menu
 
 | Field | Details |
 |---|---|
@@ -42,9 +40,9 @@ I wrote narratives for all eleven use cases in the use case diagram (Figure 5.1)
 | Postconditions | The menu is shown. No data changes. |
 | Business Rules / Notes | Past menus are read-only. |
 
-## 4.3 UC-03: Publish or Revise Menu
+**Table 4.2: Use case narrative: UC-02**
 
-**Table 4.3: Use case narrative, UC-03**
+## 4.3 UC-03: Publish or Revise Menu
 
 | Field | Details |
 |---|---|
@@ -62,9 +60,9 @@ I wrote narratives for all eleven use cases in the use case diagram (Figure 5.1)
 | Postconditions | The menu is saved and every older version is kept. |
 | Business Rules / Notes | What was served can't be changed afterwards. |
 
-## 4.4 UC-04: Submit Meal Rating
+**Table 4.3: Use case narrative: UC-03**
 
-**Table 4.4: Use case narrative, UC-04**
+## 4.4 UC-04: Submit Meal Rating
 
 | Field | Details |
 |---|---|
@@ -82,9 +80,9 @@ I wrote narratives for all eleven use cases in the use case diagram (Figure 5.1)
 | Postconditions | The rating is saved and counted in the average. |
 | Business Rules / Notes | One rating per meal, same day only (C3). Names never appear in averages (NFR-06). |
 
-## 4.5 UC-05: Apply for Mess Rebate
+**Table 4.4: Use case narrative: UC-04**
 
-**Table 4.5: Use case narrative, UC-05**
+## 4.5 UC-05: Apply for Mess Rebate
 
 | Field | Details |
 |---|---|
@@ -102,9 +100,9 @@ I wrote narratives for all eleven use cases in the use case diagram (Figure 5.1)
 | Postconditions | A pending application is visible to the student and the warden. |
 | Business Rules / Notes | At least one day's notice (C2). No overlapping applications (FR-11). |
 
-## 4.6 UC-06: Process Rebate Application
+**Table 4.5: Use case narrative: UC-05**
 
-**Table 4.6: Use case narrative, UC-06**
+## 4.6 UC-06: Process Rebate Application
 
 | Field | Details |
 |---|---|
@@ -122,9 +120,9 @@ I wrote narratives for all eleven use cases in the use case diagram (Figure 5.1)
 | Postconditions | The application has a final status and the student has been told. |
 | Business Rules / Notes | Only the warden can decide (C5, NFR-02). A decision can't be changed later. |
 
-## 4.7 UC-07: Register Complaint
+**Table 4.6: Use case narrative: UC-06**
 
-**Table 4.7: Use case narrative, UC-07**
+## 4.7 UC-07: Register Complaint
 
 | Field | Details |
 |---|---|
@@ -142,9 +140,9 @@ I wrote narratives for all eleven use cases in the use case diagram (Figure 5.1)
 | Postconditions | An open complaint is visible to the student and the committee. |
 | Business Rules / Notes | Attaching a photo is optional, shown as «extend» in Figure 5.1. |
 
-## 4.8 UC-08: Update Complaint Status
+**Table 4.7: Use case narrative: UC-07**
 
-**Table 4.8: Use case narrative, UC-08**
+## 4.8 UC-08: Update Complaint Status
 
 | Field | Details |
 |---|---|
@@ -162,9 +160,9 @@ I wrote narratives for all eleven use cases in the use case diagram (Figure 5.1)
 | Postconditions | The complaint has a new status and a remark, and the student knows. |
 | Business Rules / Notes | A complaint can't be closed without saying what was done. |
 
-## 4.9 UC-09: Conduct Menu Poll
+**Table 4.8: Use case narrative: UC-08**
 
-**Table 4.9: Use case narrative, UC-09**
+## 4.9 UC-09: Conduct Menu Poll
 
 | Field | Details |
 |---|---|
@@ -182,9 +180,9 @@ I wrote narratives for all eleven use cases in the use case diagram (Figure 5.1)
 | Postconditions | The result is visible and the action taken is recorded. |
 | Business Rules / Notes | At least two options. One vote per student. |
 
-## 4.10 UC-10: Generate Feedback Report
+**Table 4.9: Use case narrative: UC-09**
 
-**Table 4.10: Use case narrative, UC-10**
+## 4.10 UC-10: Generate Feedback Report
 
 | Field | Details |
 |---|---|
@@ -202,9 +200,9 @@ I wrote narratives for all eleven use cases in the use case diagram (Figure 5.1)
 | Postconditions | The report is available to the committee and the contractor. |
 | Business Rules / Notes | Aggregates only (NFR-06). Aggregate ratings is an «include» in Figure 5.1. |
 
-## 4.11 UC-11: Manage User Accounts
+**Table 4.10: Use case narrative: UC-10**
 
-**Table 4.11: Use case narrative, UC-11**
+## 4.11 UC-11: Manage User Accounts
 
 | Field | Details |
 |---|---|
@@ -221,3 +219,5 @@ I wrote narratives for all eleven use cases in the use case diagram (Figure 5.1)
 | Exception Flow(s) | E1. Duplicate ID: the system shows the existing account.<br>E2. Not a resident: the system refuses a student account (C1). |
 | Postconditions | The account exists with one role, or has been changed or deactivated. |
 | Business Rules / Notes | Only residents get student accounts (C1). Every change is logged (NFR-05). |
+
+**Table 4.11: Use case narrative: UC-11**

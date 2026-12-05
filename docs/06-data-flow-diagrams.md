@@ -42,8 +42,6 @@ UC-01 to UC-11; FR-01 to FR-17.
 - [x] Every process has at least one input and one output
 - [x] No data flows directly between two stores or two entities
 
-**Table 6.1: Level-0 processes and data stores**
-
 | Process | Data store | Main flows | Requirements |
 |---|---|---|---|
 | 1.0 Manage users | D1 Users | Login (Student), accounts (Administrator) | FR-01, FR-02 |
@@ -53,6 +51,8 @@ UC-01 to UC-11; FR-01 to FR-17.
 | 5.0 Manage complaints | D5 Complaints | Complaint (Student), status update (Committee) | FR-14, FR-15 |
 | 6.0 Conduct polls | D6 Polls | Polls (Committee), votes and result (Student) | FR-08, FR-09 |
 | 7.0 Generate reports | D7 Reports | Reads D3, D4, D5; reports to Committee and Contractor | FR-16, FR-17 |
+
+**Table 6.1: Level-0 processes and data stores**
 
 ## 6.3 Lower-Level DFD(s)
 

@@ -26,14 +26,14 @@ This is how the mess works today, from a student's side:
 
 Each problem below came out of my survey of 51 residents (Section 3.1, Appendix B).
 
-**Table 2.1: Problems identified**
-
-| ID | Problem Statement | Evidence / Source |
+| ID | Problem Statement | Evidence / Source (survey, interview, observation) |
 |---|---|---|
 | P1 | The menu is announced on WhatsApp but never recorded, and changes are not visible. | Survey: 88.2% check the menu on WhatsApp, 58.8% have scrolled back to find it, and 92.2% have found the food different from what was announced. |
 | P2 | Rebate applications on paper cannot be tracked by the student. | Survey: 15.7% were unsure how many rebate days were credited, and 52.9% would prefer to apply online and track it. |
 | P3 | Feedback is collected but never answered or summarised. | Survey: 37.3% got no reply or saw no change after feedback, and 66.6% would not bother giving feedback if they expected no reply. |
 | P4 | Students have no say in menu changes once polls stopped. | Open survey answer: the committee once ran polls to drop disliked dishes, but nothing changed and the polls stopped. |
+
+**Table 2.1: Problems identified**
 
 ## 2.5 Proposed Solution (Brief)
 

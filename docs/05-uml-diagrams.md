@@ -1,6 +1,6 @@
 # 5. Software Modelling and Design (UML)
 
-All diagrams in this chapter and the next use the same names for actors, classes and processes. I drew them in draw.io and exported them at high resolution.
+I drew every diagram in draw.io, which our faculty allowed in place of RSA or Lucid, and exported each one at high resolution so the labels stay readable. Actors, classes and processes keep the same names in every diagram. That way you can follow, say, RebateApplication from the class diagram through the sequence diagram and into the DFDs without it changing name.
 
 ## 5.1 Use Case Diagram
 
@@ -48,8 +48,6 @@ UC-01 to UC-11; FR-01 to FR-17; NFR-02, NFR-05.
 - [x] Multiplicity is shown on associations
 - [x] Relationship types are chosen correctly
 
-**Table 5.1: Relationships in the class diagram**
-
 | From | Relationship | To | Multiplicity | Label |
 |---|---|---|---|---|
 | User | Generalisation | 5 role classes | - | is a |
@@ -69,9 +67,11 @@ UC-01 to UC-11; FR-01 to FR-17; NFR-02, NFR-05.
 | CommitteeMember / Contractor | Association | Report | 1 to 0..* | generates / views |
 | User | Association | Notification | 1 to 0..* | receives |
 
+**Table 5.1: Relationships in the class diagram**
+
 ## 5.3 Activity Diagram(s)
 
-I drew two. The rebate workflow has the most rules, and the menu poll needs parallel steps and a loop, so together they use every main notation.
+I drew two of these. The rebate one was an easy pick, since it has the most rules. The menu poll was chosen for a different reason: it's the only workflow with steps that genuinely happen in parallel, plus a loop, so between the two diagrams every main notation gets used.
 
 ![Activity Diagram for Applying for and Processing a Rebate](../diagrams/exports/activity-diagram.png)
 
@@ -135,8 +135,6 @@ UC-05, UC-06; FR-10 to FR-13; NFR-02; C2.
 - [x] Every message matches an operation in the class diagram
 - [x] Follows the main flow of UC-05 and UC-06
 
-**Table 5.2: Messages in the sequence and communication diagrams**
-
 | No. | From → To | Message | Requirement |
 |---|---|---|---|
 | 1 | Student → Student | applyRebate(start, end, reason) | FR-10 |
@@ -147,6 +145,8 @@ UC-05, UC-06; FR-10 to FR-13; NFR-02; C2.
 | 6a / 6b | Warden → RebateApplication | [approve] approve(days, remark, by) / [reject] reject(remark, by) | FR-12, NFR-02 |
 | 7 | RebateApplication → Notification | «create» send() | FR-13 |
 | 8 | Student → Notification | markRead() | FR-13 |
+
+**Table 5.2: Messages in the sequence and communication diagrams**
 
 ## 5.5 Collaboration / Communication Diagram(s)
 

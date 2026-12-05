@@ -2,8 +2,6 @@
 
 A tick means the requirement shows up in that diagram. AD-R is the rebate activity diagram (Figure 5.3) and AD-P the poll activity diagram (Figure 5.4). Every FR maps to at least one use case, and every DFD process covers at least one FR.
 
-**Table A.1: Traceability of functional requirements**
-
 | Req. ID | Use Case(s) | Class Diag. | Activity | Sequence | Comm. | DFD Process | Problem |
 |---|---|---|---|---|---|---|---|
 | FR-01 | UC-01, UC-11 | ✓ |  |  |  | 1.0 | All |
@@ -24,7 +22,7 @@ A tick means the requirement shows up in that diagram. AD-R is the rebate activi
 | FR-16 | UC-08, UC-10 | ✓ |  |  |  | 7.0 | P2, P3 |
 | FR-17 | UC-10 | ✓ |  |  |  | 7.0 | P3 |
 
-**Table A.2: Where non-functional requirements and constraints are handled**
+**Table A.1: Traceability of functional requirements**
 
 | ID | Where it is handled in the design |
 |---|---|
@@ -40,3 +38,5 @@ A tick means the requirement shows up in that diagram. AD-R is the rebate activi
 | C4 | Free tools and institute hosting (Table 8.1) |
 | C5 | Approval exists only in the Warden class |
 | C6 | Legal feasibility (Table 8.1); NFR-02 and NFR-06 |
+
+**Table A.2: Where non-functional requirements and constraints are handled**

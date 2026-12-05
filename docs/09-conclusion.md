@@ -26,4 +26,4 @@ The survey covers only about 6% of residents and probably leans towards active W
 
 ## 9.7 Scope for Future Development
 
-The next step is building it, starting with the menu, rating and rebate modules. After that, it could link rebate days directly to the mess bill, log in with institute accounts, send push notifications, and track attendance so ratings come only from students who actually ate. Other hostels at TIET could use the same design.
+The obvious next step is to build it, starting with the menu, rating and rebate modules. After that, it could link rebate days directly to the mess bill, log in with institute accounts, send push notifications, and track attendance so ratings come only from students who actually ate. Other hostels at TIET could use the same design.
