@@ -1,13 +1,40 @@
-# 2. Problem Identification
+# 2. Sub-Domain and Problem Identification
 
-**P1. The menu is announced but not recorded.** If I want to know what's for dinner, I have to scroll back through the group to find it. And when the menu changes, nothing records what was finally served, so a complaint can't be matched to the dish later.
+## 2.1 Sub-Domain Selected
 
-**P2. Rebate applications can't be tracked.** Once the form is submitted, the student has no idea whether it reached the office, whether it was approved, or how many days were credited. Lose the form, and there's no proof it ever existed.
+**Mess management in a university hostel:** publishing the menu, collecting feedback on meals, running menu polls and handling mess rebates, for Hostel D (Neeram Hall), TIET.
 
-**P3. Feedback goes in but nothing comes out.** No reply. No update on what was done. The committee ends up with a pile of separate comments it can't add up, so a dish that fifty students hate looks the same as one that a single student dislikes. Eventually people just stop giving feedback.
+## 2.2 Existing System / Process
 
-The cause is the same in all three cases. The menu, the rebates and the feedback live in three places that can't talk to each other.
+This is how the mess works today, from a student's side:
 
-## Proposed Solution
+1. The committee agrees the menu with the caterer and posts it on the hostel WhatsApp group.
+2. If the menu changes, a new message is posted. It looks the same as the first one.
+3. To claim a rebate, a student collects a printed form, fills in the dates and reason, and drops it at the warden's office.
+4. The office approves or rejects it on paper, and the rebate days are adjusted in the mess bill later.
+5. To complain or give feedback, a student scans the QR code in the mess and fills in a web form.
+6. The committee reads the responses, if it reads them at all. Nothing is sent back to the student.
 
-The fix is one app with five roles. **Students** see a menu that stays on record, rate meals, vote in polls, raise complaints and apply for rebates. The **mess committee** publishes the menu, runs polls and handles complaints, while the **warden** approves or rejects rebates. The **contractor** gets summary reports. The **administrator** manages accounts. Because everything shares the same data, feedback stays linked to the meal it's about, and students can always see where their request stands.
+## 2.3 Limitations of the Existing System
+
+- The menu isn't stored anywhere, so there is no record of what was actually served on a given day.
+- Rebate forms give no acknowledgement and no status. A lost form leaves no proof that it was ever submitted.
+- Feedback can't be added up, so the committee can't tell a problem many students have from one that only one student has.
+- The three channels share no data, so a complaint can't be linked to the menu it is about.
+
+## 2.4 Problems to be Addressed
+
+Each problem below came out of my survey of 51 residents (Section 3.1, Appendix B).
+
+**Table 2.1: Problems identified**
+
+| ID | Problem Statement | Evidence / Source |
+|---|---|---|
+| P1 | The menu is announced on WhatsApp but never recorded, and changes are not visible. | Survey: 88.2% check the menu on WhatsApp, 58.8% have scrolled back to find it, and 92.2% have found the food different from what was announced. |
+| P2 | Rebate applications on paper cannot be tracked by the student. | Survey: 15.7% were unsure how many rebate days were credited, and 52.9% would prefer to apply online and track it. |
+| P3 | Feedback is collected but never answered or summarised. | Survey: 37.3% got no reply or saw no change after feedback, and 66.6% would not bother giving feedback if they expected no reply. |
+| P4 | Students have no say in menu changes once polls stopped. | Open survey answer: the committee once ran polls to drop disliked dishes, but nothing changed and the polls stopped. |
+
+## 2.5 Proposed Solution (Brief)
+
+I propose one role-based app for the mess, used by students, the committee, the warden, the contractor and an administrator. It keeps every published menu, with old versions, which fixes P1. Rebates are applied for online and carry a status from submission to decision, which fixes P2. Ratings and complaints are linked to the day's menu, every complaint gets a status, and the committee gets summary reports, which fixes P3. Menu polls with a recorded outcome address P4.
