@@ -18,11 +18,11 @@ Hostel Management → Mess Management
 
 ## Problem Context
 
-Mess operations at Hostel D (Neeram Hall) serving approximately 800 students across three meals daily are handled through three disconnected channels — the menu via WhatsApp, rebates on paper forms and feedback through a QR-linked web form. These channels share no common data store. So, requests cannot be tracked and feedback cannot be linked to the meal it concerns.
+The mess at Hostel D (Neeram Hall) feeds about 800 students three meals a day, but it runs on three separate channels: the menu on WhatsApp, rebates on paper forms and feedback through a QR form. None of them share data, so requests can't be tracked and feedback can't be linked to the meal it is about.
 
 ## Proposed System
 
-A single role-based application in which students view the daily menu, rate meals, submit complaints, apply for rebates and vote in menu polls. The mess committee publishes and revises the menu, acts on feedback and manages complaints. The warden approves rebates. The contractor receives consolidated reports.
+One app with five roles. Students view the daily menu, rate meals, raise complaints, apply for rebates and vote in menu polls. The mess committee publishes the menu, runs polls and handles complaints. The warden approves rebates, the contractor gets summary reports, and the administrator manages accounts.
 
 ## Actors
 

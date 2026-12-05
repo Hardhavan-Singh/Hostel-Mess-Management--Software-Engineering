@@ -12,13 +12,13 @@ I found the classes by picking out the nouns in the use case narratives, then dr
 - **Poll to PollOption is composition.** An option means nothing without its poll, and deleting the poll deletes its options. Every poll has at least two options (2..*).
 - **Menu to MenuItem is a plain association (0..* to 1..*).** A dish like paneer butter masala exists on its own and appears on many menus, which is also why the lowest-rated *items* can be found.
 - **RebateApplication stores both daysClaimed and daysApproved**, so a partial approval keeps both numbers. Its status is one of the states in the state chart (Section 12).
-- **approveRebate() exists only in Warden**, which is how NFR3 and C5 show up in the design.
+- **approveRebate() exists only in Warden.** This is how NFR3 and C5 appear in the design.
 
 **Table 7.1: Relationships in the class diagram**
 
 | From | Relationship | To | Multiplicity | Label |
 |---|---|---|---|---|
-| User | Generalisation | 5 role classes | — | is a |
+| User | Generalisation | 5 role classes | - | is a |
 | CommitteeMember | Association | Menu | 1 to 0..* | publishes |
 | Menu | Association | MenuItem | 0..* to 1..* | contains |
 | Student | Association | Rating | 1 to 0..* | submits |

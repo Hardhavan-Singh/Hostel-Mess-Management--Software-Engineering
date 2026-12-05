@@ -3,23 +3,23 @@
 **Project:** Hostel Mess Feedback, Menu and Rebate Management System  
 **Method:** Structured questionnaire circulated online  
 **Target respondents:** Resident students of Hostel D (Neeram Hall), TIET, Patiala  
-**Sample size aimed for:** 40–50 responses  
+**Sample size aimed for:** 40 to 50 responses (51 received)  
 **Instrument:** Google Forms  
 **Form link:** [Hostel Mess Experience Survey](https://forms.gle/zP4XDS6Ryxd4Ej2c7)  
 **Date of circulation:** 8 September 2026  
 
 ## Purpose
 
-The questionnaire was designed to verify from the students who actually use the mess, the three problems identified in Section 3. Each question is mapped to one of those problems so that the responses can be used as evidence when stating the functional requirements of the proposed system.
+I made this survey to check the three problems from Section 2 with the students who actually use the mess. Each question maps to one problem, so the answers can back up the requirements.
 
-## Section A — Background
+## Section A: Background
 
 1. Which hostel do you reside in? 
    *Hostel D (Neeram Hall) / Other*
 2. How many meals do you usually eat in the mess each day?  
    *0 / 1 / 2 / 3*
 
-## Section B — Menu Communication (Problem 1)
+## Section B: Menu Communication (Problem 1)
 
 3. How do you currently check the mess menu?  
    *Hostel WhatsApp group / Ask a friend / Notice board / I do not check it*
@@ -30,7 +30,7 @@ The questionnaire was designed to verify from the students who actually use the 
 6. Would you use a single page or application that always displays the current day's menu?  
    *Yes / No / Maybe*
 
-## Section C — Mess Rebates (Problem 2)
+## Section C: Mess Rebates (Problem 2)
 
 7. Have you ever applied for a mess rebate?  
    *Yes / No*
@@ -41,7 +41,7 @@ The questionnaire was designed to verify from the students who actually use the 
 10. Would you prefer to apply for a rebate online and track its status until a decision is made?  
     *Yes / No / Maybe*
 
-## Section D — Feedback and Complaints (Problem 3)
+## Section D: Feedback and Complaints (Problem 3)
 
 11. Have you ever submitted feedback or a complaint through the QR code displayed in the mess?  
     *Yes / No*
@@ -52,7 +52,7 @@ The questionnaire was designed to verify from the students who actually use the 
 14. Would you rate individual meals if doing so took less than fifteen seconds?  
     *Yes / No / Maybe*
 
-## Section E — Open Response
+## Section E: Open Response
 
 15. In your view, what is the single biggest problem with the present mess system?  
     *(long answer)*
@@ -61,11 +61,11 @@ The questionnaire was designed to verify from the students who actually use the 
 
 | Problem | Questions |
 |---|---|
-| P1 — Menu is announced but not recorded | 3, 4, 5, 6 |
-| P2 — Rebate applications cannot be tracked | 7, 8, 9, 10 |
-| P3 — Feedback is collected but never closed | 11, 12, 13, 14 |
+| P1: Menu is announced but not recorded | 3, 4, 5, 6 |
+| P2: Rebate applications can't be tracked | 7, 8, 9, 10 |
+| P3: Feedback goes in but nothing comes out | 11, 12, 13, 14 |
 | General / unanticipated issues | 15 |
 
 ## Note on Method
 
-A questionnaire was chosen over interviews because the problems concern the routine experience of a large number of students rather than the detailed working of any one role and a sample of this size gives a more reliable picture of how widespread each problem is. A short interview with members of the mess committee is planned as a second stage, to understand the administrative side of the process which students do not see.
+I chose a survey because these are everyday problems shared by many students, and a survey shows how common each one is. For the committee's side, which students don't see, I plan a short interview as the next step.

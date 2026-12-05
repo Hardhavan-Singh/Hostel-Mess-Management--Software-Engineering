@@ -1,10 +1,10 @@
 # 14. Feasibility Analysis
 
-I checked whether the system can be built, afforded, used and finished in time. The numbers below are rough estimates for a first working version built by me alone, not a quote.
+This section checks whether the system can be built, paid for, used and finished in time. The numbers are rough estimates for a first version that I would build on my own.
 
 ## 14.1 Technical Feasibility
 
-Nothing in the design needs unusual technology. A mobile-friendly web app covers NFR1, since students already check the menu on their phones. The plan is React for the interface, Node.js with Express for the server and PostgreSQL for the database, which I have already used in my DBMS project. All of these are free and open source, which meets C4. The main technical risk is logging in with institute accounts: if the institute doesn't allow single sign-on, the administrator creates accounts from the resident list instead (UC-11).
+Nothing in the design needs unusual technology. A mobile-friendly web app covers NFR1, since students already check the menu on their phones. The plan is React for the interface, Node.js with Express for the server and PostgreSQL for the database, which I have already used in my DBMS project. All of these are free and open source, which meets C4. The main technical risk is logging in with institute accounts. If the institute doesn't allow that, the administrator can create accounts from the resident list instead (UC-11).
 
 ## 14.2 Size and Effort Estimate
 
@@ -35,7 +35,7 @@ On the benefit side, 13.7% of the survey had applied for a rebate. Across about 
 
 ## 14.4 Operational Feasibility
 
-The survey suggests students would use it: 66.7% would rate meals if it is quick, and 52.9% would rather apply for rebates online. The real risk is adoption by the committee and warden, because the system is only useful if the menu and decisions are actually entered. A menu page on its own drew only 56.9% "yes", which is why the menu sits alongside ratings, polls and rebates instead of being the main feature.
+The survey suggests students would use it: 66.7% would rate meals if it is quick, and 52.9% would rather apply for rebates online. The bigger risk is whether the committee and warden will use it, because the app is only useful if they actually enter the menu and their decisions. A menu page on its own drew only 56.9% "yes", which is why the menu sits alongside ratings, polls and rebates instead of being the main feature.
 
 ## 14.5 Schedule Feasibility
 

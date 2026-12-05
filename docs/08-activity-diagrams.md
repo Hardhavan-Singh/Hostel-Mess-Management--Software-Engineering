@@ -1,6 +1,6 @@
 # 8. Activity Diagrams
 
-I drew two: the rebate workflow, because it has the most rules, and the menu poll, because it needs parallel steps and a loop. Between them they cover all the main notations.
+I drew two activity diagrams. I picked the rebate workflow because it has the most rules, and the menu poll because it needs parallel steps and a loop. Together they use all the main notations.
 
 ## 8.1 Rebate Application and Processing
 
