@@ -39,5 +39,5 @@ The matrix links each requirement back to the problem it solves and forward to i
 | C1 | UC-11, E2 |
 | C2 | validateNotice(); first check in AD-R, SD and STM |
 | C3 | Rating.isDuplicate(); UC-04 E1 and E2 |
-| C4 | To be covered in the feasibility study |
+| C4 | Free tools and institute hosting (Section 14.3) |
 | C5 | Same as NFR3: approval exists only in the Warden class |
