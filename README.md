@@ -42,11 +42,11 @@ Student · Mess Committee Member · Warden · Mess Contractor · Administrator
 
 | Folder | Contents |
 |---|---|
-| `docs/` | Report sections 1 to 15, one file each |
+| `docs/` | Report chapters 1 to 9, references and appendices A and B, one file each |
 | `diagrams/` | draw.io source files (.drawio) |
 | `diagrams/exports/` | Exported PNG diagrams for the report |
-| `survey/` | Questionnaire and summary of the 51 responses |
-| `report/` | Lab evaluation report (PDF and Word) |
+| `survey/` | Questionnaire and results chart (full responses in docs/appendix-b) |
+| `report/` | Final report in the department template (PDF and Word) |
 
 ## Progress
 
@@ -55,7 +55,7 @@ Student · Mess Committee Member · Warden · Mess Contractor · Administrator
 - [x] Introduction to the domain
 - [x] Sub-domain and problem identification
 - [x] Requirement gathering and analysis (51 survey responses)
-- [x] SRS (17 functional requirements, 6 non-functional requirements, 5 constraints)
+- [x] SRS (17 functional requirements, 6 non-functional requirements, 6 constraints)
 - [x] Use case narratives (11 use cases)
 - [x] Use case diagram
 - [x] Class diagram
