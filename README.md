@@ -42,7 +42,7 @@ Student · Mess Committee Member · Warden · Mess Contractor · Administrator
 
 | Folder | Contents |
 |---|---|
-| `docs/` | Report sections 1 to 13, one file each |
+| `docs/` | Report sections 1 to 15, one file each |
 | `diagrams/` | draw.io source files (.drawio) |
 | `diagrams/exports/` | Exported PNG diagrams for the report |
 | `survey/` | Questionnaire and summary of the 51 responses |
@@ -65,8 +65,8 @@ Student · Mess Committee Member · Warden · Mess Contractor · Administrator
 - [x] Data flow diagrams (Context, Level-0, Level-1 for rebate management)
 - [x] State chart for RebateApplication (other relevant diagram)
 - [x] Traceability matrix
-- [ ] Feasibility analysis
-- [ ] Conclusion
+- [x] Feasibility analysis
+- [x] Conclusion
 
 ### Implementation Phase 
 - [ ] Database schema
