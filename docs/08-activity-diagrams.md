@@ -8,7 +8,7 @@ I drew two activity diagrams. I picked the rebate workflow because it has the mo
 
 *Figure 8.1: Activity diagram for a mess rebate (UC-05, UC-06)*
 
-The swimlanes are Student, System and Warden. The system makes two checks in a row, notice and then overlap, and failing either ends the activity with a rejection. A valid application is stored as Pending, acknowledged and passed to the warden. The warden's decision node has three guarded branches, **[approve full]**, **[approve partial]** and **[reject]**, which meet again at a merge node before the student is notified.
+The swimlanes are Student, System and Warden. First the system checks the notice period, then it checks for overlapping dates. Fail either one and the activity ends with a rejection. A valid application gets stored as Pending, the student gets an acknowledgement, and it moves on to the warden. The warden's decision node has three guarded branches, **[approve full]**, **[approve partial]** and **[reject]**. They come together again at a merge node, and then the student is notified.
 
 ## 8.2 Menu Poll
 
@@ -16,4 +16,4 @@ The swimlanes are Student, System and Warden. The system makes two checks in a r
 
 *Figure 8.2: Activity diagram for a menu poll (UC-09)*
 
-The lanes are Mess Committee, System and Student. Invalid poll details end only that branch at a **flow final** node. After the poll is stored, a **fork** sends the notification and schedules the closing time in parallel, and a **join** waits for both. Voting runs in a **loop** while the poll is open. The outcome node has three branches, [no votes], [tie] and [clear winner]. A second fork lets the committee act on the result while the system publishes it (a **send-signal** action).
+The lanes here are Mess Committee, System and Student. If the poll details are invalid, only that branch ends, at a **flow final** node. Once the poll is stored, a **fork** lets the system notify students and schedule the closing time in parallel, and a **join** waits for both. Voting is a **loop** that runs while the poll is open. When it closes, there are three outcomes: [no votes], [tie] or [clear winner]. A second fork then lets the committee act on the result while the system publishes it, shown as a **send-signal** action.

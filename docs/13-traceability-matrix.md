@@ -1,6 +1,6 @@
 # 13. Traceability Matrix
 
-The matrix links each requirement back to the problem it solves and forward to its use case, DFD process, classes and diagrams. I used it as a check: every requirement has a use case, every DFD process covers a requirement, and no diagram shows a function that no requirement asks for.
+The matrix traces each requirement back to the problem it solves, and forward to its use case, DFD process, classes and diagrams. I mainly used it as a check. Does every requirement have a use case? Does every DFD process cover a requirement? Is there anything in a diagram that no requirement asked for? If any answer was wrong, something needed fixing.
 
 *Short forms:* UCD use case diagram, AD-R / AD-P rebate / poll activity diagram, SD/CoD sequence and collaboration diagrams, STM state chart.
 

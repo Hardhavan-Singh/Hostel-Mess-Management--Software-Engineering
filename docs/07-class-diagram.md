@@ -1,6 +1,6 @@
 # 7. Class Diagram
 
-I found the classes by picking out the nouns in the use case narratives, then dropped those that were really attributes, duplicates, or outside the system. Operations come from the steps in the narratives and the messages in the sequence diagram.
+I found the classes by going through the use case narratives and picking out the nouns. Some turned out to be attributes, some were duplicates, and a few were outside the system, so I dropped them. The operations come from the steps in the narratives and from the messages in the sequence diagram.
 
 ![Class diagram](../diagrams/exports/class-diagram.png)
 

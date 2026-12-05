@@ -4,7 +4,7 @@ This section checks whether the system can be built, paid for, used and finished
 
 ## 14.1 Technical Feasibility
 
-Nothing in the design needs unusual technology. A mobile-friendly web app covers NFR1, since students already check the menu on their phones. The plan is React for the interface, Node.js with Express for the server and PostgreSQL for the database, which I have already used in my DBMS project. All of these are free and open source, which meets C4. The main technical risk is logging in with institute accounts. If the institute doesn't allow that, the administrator can create accounts from the resident list instead (UC-11).
+Nothing here needs unusual technology. Students already check the menu on their phones, so a mobile-friendly web app makes sense (NFR1). I'd use React for the screens, Node.js with Express for the server and PostgreSQL for the database, which I've already worked with in my DBMS project. All of it is free and open source, so C4 is met. The one real technical risk is logging in with institute accounts. If that isn't allowed, the administrator can create accounts from the resident list instead (UC-11).
 
 ## 14.2 Size and Effort Estimate
 
@@ -31,11 +31,11 @@ COCOMO assumes professional developers working full time, so for one student wor
 | Domain | Institute sub-domain or IP address | ₹0 |
 | Development | Built by me as a student project | No cash cost |
 
-On the benefit side, 13.7% of the survey had applied for a rebate. Across about 800 residents that is roughly 110 rebate forms. At about 10 minutes of office work each, handling that many forms online would save roughly **18 hours of manual work**, on rebates alone. The bigger gains, such as fewer repeated complaints and the committee having real data to show the caterer, are harder to put a number on.
+On the benefit side, 13.7% of survey respondents had applied for a rebate. Scaled to about 800 residents, that's roughly 110 forms. If each takes about 10 minutes of office work, moving them online saves around **18 hours of manual work**, just on rebates. The bigger gains are harder to measure, like fewer repeated complaints and the committee finally having data to show the caterer.
 
 ## 14.4 Operational Feasibility
 
-The survey suggests students would use it: 66.7% would rate meals if it is quick, and 52.9% would rather apply for rebates online. The bigger risk is whether the committee and warden will use it, because the app is only useful if they actually enter the menu and their decisions. A menu page on its own drew only 56.9% "yes", which is why the menu sits alongside ratings, polls and rebates instead of being the main feature.
+Would students actually use it? The survey says yes: 66.7% would rate meals if it's quick, and 52.9% would rather apply for rebates online. The bigger risk is whether the committee and warden will use it, because the app is only useful if they enter the menu and their decisions. Also, a menu page on its own got only 56.9% "yes". That's why the menu sits next to ratings, polls and rebates instead of being the main feature.
 
 ## 14.5 Schedule Feasibility
 
@@ -54,4 +54,4 @@ That is about 9 weeks for a first version with the core modules. Given the effor
 
 ## 14.6 Verdict
 
-The system is feasible. It needs no money, uses tools I already know, and the survey shows students would use it. The two things to watch are the committee's willingness to enter data and how much time I can give it alongside coursework.
+So, is it feasible? Yes. It costs nothing, it uses tools I already know, and the survey suggests students would use it. Two things could slow it down: the committee not entering data, and how much time I can spare alongside coursework.

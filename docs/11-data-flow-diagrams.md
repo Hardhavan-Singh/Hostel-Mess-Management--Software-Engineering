@@ -1,6 +1,6 @@
 # 11. Data Flow Diagrams
 
-The DFDs show where data comes from, which process changes it, where it is stored and where it goes. They are logical DFDs, so they don't say anything about technology. External entities are rectangles, processes are numbered, data stores are open-ended boxes (D1 to D7) and data flows are labelled arrows.
+The DFDs follow the data: where it comes from, which process changes it, where it gets stored and where it ends up. They're logical DFDs. Nothing in them depends on technology. Entities are rectangles, processes are numbered, stores are open-ended boxes (D1 to D7), and flows are labelled arrows.
 
 ## 11.1 Context Diagram
 
@@ -34,8 +34,8 @@ The whole system is one process, 0.0, with the five external entities around it 
 
 *Figure 11.3: Level-1 DFD for 4.0 Manage rebates*
 
-Rebate management has the most steps, so it is broken down: **4.1** receive application, **4.2** validate dates (reads existing applications from D4), **4.3** record application and acknowledge, **4.4** review by the warden, **4.5** compute rebate days and write the final record, **4.6** notify the student.
+Rebate management has the most steps, so that's the process I broke down. **4.1** receives the application. **4.2** validates the dates by reading existing applications from D4. **4.3** records the application and sends an acknowledgement, **4.4** is the warden's review, **4.5** works out the rebate days and writes the final record, and **4.6** notifies the student.
 
 ## 11.4 Balancing
 
-Every flow into and out of 0.0 appears in the Level-0 DFD, and every flow into and out of 4.0 appears in Level 1. While checking this I found poll data and poll results missing from the committee flows in the context diagram, and added them. No flow goes directly between two entities, two stores, or a store and an entity.
+Every flow in and out of 0.0 shows up in the Level-0 DFD, and every flow in and out of 4.0 shows up in Level 1. Checking this turned out to be useful. It showed that poll data and poll results were missing from the committee's flows in the context diagram, so I added them. There are no flows directly between two entities, two stores, or a store and an entity.
