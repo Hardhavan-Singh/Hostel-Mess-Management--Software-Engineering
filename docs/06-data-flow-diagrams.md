@@ -10,7 +10,7 @@ I used **Yourdon–DeMarco notation** throughout: external entities are rectangl
 
 **Description of the diagram:**
 
-Figure 6.1 shows the whole system as one process, 0.0, with the five external entities around it. Students send credentials, ratings, rebate applications, complaints and votes, and get back the menu, statuses and alerts. The committee sends menu and poll data, complaint updates and report requests, and receives complaints, poll results and reports. The warden gets pending applications and sends decisions, the contractor requests and receives reports, and the administrator sends account data and gets confirmations.
+Figure 6.1 shows the whole system as one process, 0.0, with the five external entities around it. Students put in the most: credentials, ratings, rebate applications, complaints and votes. In return they get the menu, statuses and alerts. The committee sends menu and poll data and complaint updates, and gets complaints, poll results and reports back. The other three are simpler. The warden sees pending applications and sends decisions, the contractor asks for reports, and the administrator sends account details.
 
 **Related use cases / requirements:**
 

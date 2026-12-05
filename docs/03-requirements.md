@@ -19,6 +19,12 @@ Why a survey? These are everyday problems shared by many students, and a survey 
 
 **Limitation:** 51 replies is only about 6% of residents, and since the form went out on WhatsApp, it probably reached the students most active there.
 
+Three answers stood out, and Figure 3.1 puts them side by side. Each one ended up shaping a requirement: menu versions (FR-05), online rebates (FR-10) and a rating that takes seconds (NFR-03).
+
+![Three survey results that shaped the requirements](images/survey-donuts.png)
+
+*Figure 3.1: Three survey results that shaped the requirements*
+
 One open answer described the whole problem in a line: “Everything is cluttered they should be in one application.” Another led directly to the menu poll module (P4).
 
 ## 3.2 Intended Users / Stakeholders
@@ -58,6 +64,12 @@ Table 3.2 lists the functional requirements. Priority is High (H), Medium (M) or
 | FR-17 | The system shall make the rating and complaint reports available to the contractor. | L | P3 |
 
 **Table 3.2: Functional requirements**
+
+Rebates carry the most high-priority requirements, which makes sense: that's where a lost form actually costs a student money. Figure 3.2 shows how the requirements spread across modules.
+
+![Functional requirements by module and priority](images/fr-modules.png)
+
+*Figure 3.2: Functional requirements by module and priority*
 
 ## 3.4 Non-Functional Requirements
 

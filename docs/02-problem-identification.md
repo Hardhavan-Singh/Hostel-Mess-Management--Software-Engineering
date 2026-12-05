@@ -37,4 +37,8 @@ Table 2.1 lists the four problems, each with the survey evidence behind it (see 
 
 ## 2.5 Proposed Solution (Brief)
 
-I propose one role-based app for the mess, used by students, the committee, the warden, the contractor and an administrator. It keeps every published menu, with old versions, which fixes P1. Rebates are applied for online and carry a status from submission to decision, which fixes P2. Ratings and complaints are linked to the day's menu, every complaint gets a status, and the committee gets summary reports, which fixes P3. Menu polls with a recorded outcome address P4.
+I propose one role-based app for the mess, used by students, the committee, the warden, the contractor and an administrator. It keeps every published menu, with old versions, which fixes P1. Rebates are applied for online and carry a status from submission to decision, which fixes P2. Ratings and complaints are linked to the day's menu, every complaint gets a status, and the committee gets summary reports, which fixes P3. Menu polls with a recorded outcome address P4. Figure 2.1 shows how this splits into seven modules.
+
+![The seven modules of the proposed system](images/modules.png)
+
+*Figure 2.1: The seven modules of the proposed system*

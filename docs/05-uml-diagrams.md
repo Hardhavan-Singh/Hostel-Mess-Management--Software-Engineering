@@ -33,7 +33,7 @@ UC-01 to UC-11; FR-01 to FR-17.
 
 **Description of the diagram:**
 
-I picked the classes out of the nouns in the narratives and dropped anything that was really an attribute or sat outside the system. Every attribute has a type and every operation has parameters.
+The classes came from the nouns in my use case narratives. Anything that turned out to be just an attribute, or something outside the system, I dropped. Every attribute has a type, and every operation lists its parameters.
 
 User is abstract, because nobody is just a "user". Student, CommitteeMember, Warden, Contractor and Administrator inherit from it. Poll to PollOption is the one composition: delete a poll and its options go too, and a poll needs at least two (2..*). Menu to MenuItem is a plain many-to-many association, since a dish like paneer butter masala appears on many menus. RebateApplication keeps daysClaimed and daysApproved separately so a partial approval keeps both numbers, and approveRebate() exists only in Warden, which is how NFR-02 and C5 show up in the design. Table 5.1 lists every relationship with its multiplicity.
 

@@ -6,11 +6,11 @@ The mess runs on three channels that don't talk to each other. The menu is never
 
 ## 9.2 Requirements Gathered (Summary)
 
-From a survey of 51 residents, I wrote 17 functional requirements across seven modules: users, menu, ratings, polls, rebates, complaints and reports. There are 6 measurable non-functional requirements covering performance, security, usability, reliability, auditability and privacy, plus 6 constraints. Every requirement traces to a problem.
+The survey of 51 residents turned into 17 functional requirements across seven modules (Figure 2.1). On top of those sit 6 non-functional requirements, each with a number you can test against, and 6 constraints. Every single requirement traces back to a problem.
 
 ## 9.3 Proposed Software Solution
 
-One role-based web app, built mobile-first, for students, the mess committee, the warden, the contractor and an administrator. It records every menu with its versions, takes ratings and complaints linked to the day's menu, handles rebates from application to decision, runs menu polls, and produces summary reports.
+A single mobile-first web app with five roles. It keeps every menu and its older versions. Ratings and complaints are tied to the day's menu. Rebates go from application to decision without paper, polls finally lead somewhere, and the committee gets reports it can actually use.
 
 ## 9.4 Major Design Decisions
 

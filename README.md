@@ -45,7 +45,7 @@ Student · Mess Committee Member · Warden · Mess Contractor · Administrator
 | `docs/` | Report chapters 1 to 9, references and appendices A and B, one file each |
 | `diagrams/` | draw.io source files (.drawio) |
 | `diagrams/exports/` | Exported PNG diagrams for the report |
-| `survey/` | Questionnaire and results chart (full responses in docs/appendix-b) |
+| `survey/` | Questionnaire (full responses and charts in docs/appendix-b) |
 | `report/` | Final report in the department template (PDF and Word) |
 
 ## Progress
